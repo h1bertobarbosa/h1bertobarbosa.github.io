@@ -265,9 +265,16 @@
       {% endif %}
 
       {% assign id = snippet | split: '"' | first %}
+      {% comment %} Accessible name for the icon-only anchor link {% endcomment %}
+      {% assign heading_html = snippet | split: mark_end | first %}
+      {% assign heading_attrs = heading_html | split: '>' | first | append: '>' %}
+      {% assign heading_text = heading_html | remove_first: heading_attrs | strip_html | strip | escape_once %}
+
       {% assign anchor = '<a href="#'
         | append: id
-        | append: '" class="anchor text-muted"><i class="fas fa-hashtag"></i></a>'
+        | append: '" class="anchor text-muted" aria-label="Link para a seção: '
+        | append: heading_text
+        | append: '"><i class="fas fa-hashtag"></i></a>'
       %}
 
       {% assign left = snippet | split: mark_end | first %}
