@@ -18,3 +18,13 @@
 :root[data-bs-theme='light'] {
   --highlight-lineno-color: #6e6e6e;
 }
+
+// "Anterior"/"Próximo" sem aria-label, para o nome do link incluir o título do post
+.post-navigation .btn::before {
+  content: attr(data-label);
+}
+
+// O link do Disqus não pode se distinguir só pela cor
+#disqus_thread > p a {
+  text-decoration: underline;
+}
