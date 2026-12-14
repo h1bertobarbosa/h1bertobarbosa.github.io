@@ -20,11 +20,19 @@
 
 <script>
   {% comment %} Note: dependent library will be loaded in `js-selector.html` {% endcomment %}
-  document.addEventListener('DOMContentLoaded', () => {
+  document.addEventListener('DOMContentLoaded', async () => {
+    {% comment %} Extra unaccented copy of each post, so "resiliencia" also finds "resiliência" {% endcomment %}
+    const unaccent = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const response = await fetch('{{ '/assets/js/data/search.json' | relative_url }}');
+    const posts = (await response.json()).map((post) => ({
+      ...post,
+      unaccented: unaccent([post.title, post.categories, post.tags, post.content].join(' '))
+    }));
+
     SimpleJekyllSearch({
       searchInput: document.getElementById('search-input'),
       resultsContainer: document.getElementById('search-results'),
-      json: '{{ '/assets/js/data/search.json' | relative_url }}',
+      json: posts,
       searchResultTemplate: '{{ result_elem | strip_newlines }}',
       noResultsText: '{{ not_found }}',
       templateMiddleware: function(prop, value, template) {
