@@ -7,13 +7,13 @@ categories: [Engenharia de Software, Microsserviços, Monitoramento e Telemetria
 tags: [NodeJS, Mongoose, OpenTelemetry, MongoDB, Microservices, Observability, Debugging, Software Engineering, DevOps, Backend, Cloud, Instrumentation, API Integration, Developer Experience, Production Issues]
 ---
 
-**O erro inesperado**
+## O erro inesperado
 
 Num ecossistema moderno de microsserviços, observabiliade é lei. Nossa stack — fundamentada em Node.js, NestJS e Mongoose — nos passava segurança. Para manter tudo sob vigilância, contávamos com o OpenTelemetry, ferramenta poderosa para rastrear o comportamento da aplicação. Tudo parecia sob controle até que um erro traiçoeiro começou a pipocar justamente num de nossos apps mais críticos: `MongoRuntimeError: Unexpected null cursor id`.
 
 Neste relato, dividimos os bastidores da investigação que nos levou de suspeitas sobre o MongoDB até uma descoberta surpreendente na camada de instrumentação da nossa própria aplicação.
 
-**O sintoma**
+## O sintoma
 
 O sinal de alerta soava sempre no mesmo serviço: o app responsável por integrar pedidos e acompanhar entregas com um parceiro logístico. Bastava uma consulta mais pesada — envolvendo leitura de grandes volumes de dados — e pronto: falha abrupta, com a mensagem:
 
@@ -31,11 +31,11 @@ O sinal de alerta soava sempre no mesmo serviço: o app responsável por integra
 
 O estrago era imediato: o serviço não parava em pé.
 
-**A descoberta**
+## A descoberta
 
 Quando esgotamos todas as hipóteses óbvias, sobrou olhar para o que ninguém costuma ver: a **instrumentação de telemetria**. Foi então que resolvemos um teste quase desesperado — desligar o OpenTelemetry temporariamente. O resultado? Silêncio total. O erro sumiu como se nunca tivesse existido. Identificamos o culpado, mas ficou a pulga atrás da orelha: _como exatamente isso acontecia?_
 
-**Entendendo a causa**
+## Entendendo a causa
 
 A explicação estava no coração do OpenTelemetry: a prática do _monkey-patching_. Em outras palavras, a biblioteca se infiltra nas funções internas do Mongoose e do driver do MongoDB — envelopando métodos como `.find()`, `.exec()` e `.cursor()` para medir tempos de execução e coletar metadados.
 
@@ -43,7 +43,7 @@ Acontece que havia um desalinhamento crítico. Nosso projeto rodava o **Mongoose
 
 O resultado foi um curto-circuito: mudanças internas do Mongoose v8 alteraram o jeito de gerenciar cursores e seus IDs. A instrumentação velha, ao tentar monitorar isso, acabava bagunçando o fluxo — e o `cursor.id` simplesmente se perdia antes da requisição do próximo lote de dados.
 
-**A resolução**
+## A resolução
 
 Uma vez descoberto o ponto fraco, a correção foi quase trivial: bastava alinhar as versões do OpenTelemetry com o novo Mongoose. Bastou uma alteração no `package.json`:
 
@@ -57,21 +57,7 @@ Uma vez descoberto o ponto fraco, a correção foi quase trivial: bastava alinha
 
 Com as dependências sincronizadas, reimplantamos o serviço — e não só o erro evaporou, como a telemetria voltou a funcionar impecavelmente.
 
-O Que Fica de Lição
-
-Essa saga de debugging trouxe lições preciosas:
-
-Observabilidade tem custo — Instrumentação não é só passiva: é código rodando junto com seu sistema, sujeito a bugs e incompatibilidades.
-
-Grandes atualizações pedem atenção ao redor — Migrar para uma nova versão principal de uma dependência exige verificar se todo o ecossistema (plugins, wrappers, monitoramentos) acompanha o ritmo.
-
-Desligar para isolar — Quando tudo parece sem explicação, desligar componentes um a um ainda é uma das táticas mais eficientes para achar o verdadeiro vilão.
-
-No fim, um erro incômodo no banco de dados acabou ensinando mais do que mil tutoriais sobre a delicada dança entre dependências e monitoramento. Se esta experiência economizar horas de investigação para outro time, já valeu cada linha de log analisada.
-
-Com as dependências sincronizadas, reimplantamos o serviço — e não só o erro evaporou, como a telemetria voltou a funcionar impecavelmente.
-
-**O Que Fica de Lição**
+## O Que Fica de Lição
 
 Essa saga de debugging trouxe lições preciosas:
 
