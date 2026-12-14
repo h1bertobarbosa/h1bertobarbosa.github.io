@@ -5,6 +5,7 @@ title: "Promises em Nodejs Paralelo, Sequencial e Corrida – Qual usar?"
 date: 2025-07-18 21:44:00 -0300
 categories: [Backend]
 tags: [JavaScript, Node.js, Performance]
+description: "Execução paralela, sequencial ou corrida? Exemplos práticos de Promises no Node.js e quando usar cada abordagem."
 ---
 
 # Promises em Node.js: Paralelo, Sequencial e Corrida – Como Escolher?

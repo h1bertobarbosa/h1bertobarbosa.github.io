@@ -5,6 +5,7 @@ title:  "Clean Code: o jeito de não se xingar no futuro"
 date:   2024-08-23 08:59:14 -0300
 categories: [Testes e Qualidade]
 tags: [Clean Code, Boas Práticas]
+description: "Princípios de Clean Code para nomes, funções, comentários e testes, e por que eles facilitam a manutenção do software."
 ---
 
 ## Introdução

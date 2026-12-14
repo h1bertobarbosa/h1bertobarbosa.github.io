@@ -1,10 +1,11 @@
 ---
 layout: post
 author: humberto_barbosa
-title: "Como um cache simples reduziu nosso tempo de cotacao em 80%"
+title: "Como um cache simples reduziu nosso tempo de cotação em 80%"
 date: 2026-01-13 08:50:00 -0300
 categories: [Backend]
 tags: [Performance, Integrações, Node.js]
+description: "Como o padrão Cache-Aside levou a cotação de frete de cerca de 1 s para 100–200 ms e cortou em torno de 60% das chamadas externas."
 ---
 
 Esses dias eu estava lembrando de um problema interessante que enfrentei em um serviço de cotação de frete.

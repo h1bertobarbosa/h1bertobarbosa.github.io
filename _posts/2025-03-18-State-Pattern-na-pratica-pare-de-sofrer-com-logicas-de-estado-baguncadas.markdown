@@ -5,6 +5,7 @@ title: "State Pattern na prática - pare de sofrer com lógicas de estado bagun�
 date: 2025-03-18 18:32:08 -0300
 categories: [Testes e Qualidade]
 tags: [Design Patterns, Clean Code]
+description: "Troque if e switch espalhados por classes de estado, com um exemplo prático do State Pattern em TypeScript."
 ---
 
 Descobrir o **State Pattern** foi um ponto de virada. Esse padrão não é o mais falado, mas resolve um problema real: código inchado por condicionais monstruosas.

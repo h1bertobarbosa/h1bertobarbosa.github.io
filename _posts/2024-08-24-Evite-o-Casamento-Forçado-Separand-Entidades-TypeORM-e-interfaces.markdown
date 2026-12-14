@@ -5,6 +5,7 @@ title:  "Evite o Casamento Forçado: Separando Entidades TypeORM de Interfaces"
 date:   2024-08-24 13:25:14 -0300
 categories: [Arquitetura]
 tags: [Arquitetura, Desacoplamento, DDD]
+description: "Como separar entidades TypeORM das interfaces com entidades de domínio e Repository, e reduzir o acoplamento com a persistência."
 ---
 
 # Evite o Casamento Forçado: Separando Entidades TypeORM e Interfaces

@@ -5,11 +5,12 @@ title: "Quando a telemetria virou o bug: um caso real com Mongoose e OpenTelemet
 date: 2025-06-14 20:14:00 -0300
 categories: [Backend]
 tags: [Observabilidade, MongoDB, Node.js]
+description: "Um erro de cursor no MongoDB causado pela instrumentação defasada do OpenTelemetry: a investigação, a correção e as lições."
 ---
 
 ## O erro inesperado
 
-Num ecossistema moderno de microsserviços, observabiliade é lei. Nossa stack — fundamentada em Node.js, NestJS e Mongoose — nos passava segurança. Para manter tudo sob vigilância, contávamos com o OpenTelemetry, ferramenta poderosa para rastrear o comportamento da aplicação. Tudo parecia sob controle até que um erro traiçoeiro começou a pipocar justamente num de nossos apps mais críticos: `MongoRuntimeError: Unexpected null cursor id`.
+Num ecossistema moderno de microsserviços, observabilidade é lei. Nossa stack — fundamentada em Node.js, NestJS e Mongoose — nos passava segurança. Para manter tudo sob vigilância, contávamos com o OpenTelemetry, ferramenta poderosa para rastrear o comportamento da aplicação. Tudo parecia sob controle até que um erro traiçoeiro começou a pipocar justamente num de nossos apps mais críticos: `MongoRuntimeError: Unexpected null cursor id`.
 
 Neste relato, dividimos os bastidores da investigação que nos levou de suspeitas sobre o MongoDB até uma descoberta surpreendente na camada de instrumentação da nossa própria aplicação.
 

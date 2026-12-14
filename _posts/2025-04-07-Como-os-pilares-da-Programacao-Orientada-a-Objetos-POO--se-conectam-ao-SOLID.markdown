@@ -5,6 +5,7 @@ title: "Como os pilares da Programação Orientada a Objetos (POO) se conectam a
 date: 2025-04-07 11:05:08 -0300
 categories: [Testes e Qualidade]
 tags: [POO, SOLID]
+description: "Como abstração, encapsulamento, herança e polimorfismo se conectam aos cinco princípios SOLID."
 ---
 
 

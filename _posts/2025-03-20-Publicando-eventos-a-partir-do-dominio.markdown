@@ -5,6 +5,7 @@ title: "Publicando eventos a partir do domínio - com NestJS"
 date: 2025-03-20 11:20:08 -0300
 categories: [Arquitetura]
 tags: [NestJS, DDD, Arquitetura]
+description: "O que são eventos de domínio, quando usar e como publicá-los a partir do agregado com NestJS e CQRS."
 ---
 
 ## 📌 Eventos de Domínio: O que são e por que usar?

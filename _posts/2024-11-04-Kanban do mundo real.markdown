@@ -5,6 +5,7 @@ title: "Kanban do mundo real"
 date: 2024-11-04 06:33:14 -0300
 categories: [Carreira e Processos]
 tags: [Metodologias Ágeis]
+description: "Kanban e Lean no desenvolvimento de software: visualizar o fluxo, reduzir desperdícios e melhorar continuamente."
 ---
 
 O **Kanban** surgiu na Toyota para manter a produção enxuta e evitar desperdícios. O conceito é simples: só se faz algo quando realmente precisa ser feito. Imagine uma fábrica de carros onde as peças só são produzidas quando acabam no estoque. Isso evita acúmulo, desperdício e mantém tudo fluindo.

@@ -5,6 +5,7 @@ title: "O Que São Containers?"
 date: 2024-11-03 10:53:14 -0300
 categories: [DevOps]
 tags: [Docker, DevOps]
+description: "O que são containers, como diferem de máquinas virtuais, para que serve a orquestração e o que muda entre Docker e LXC."
 ---
 
 Imagine um container de navio que transporta cargas variadas. Esse container mantém a carga isolada e organizada, pronta para ser transportada a qualquer destino sem preocupações. Em desenvolvimento de software, a ideia é similar: **containers** são pacotes que agrupam o código da aplicação, configurações e dependências, garantindo que ela funcione perfeitamente em qualquer ambiente.

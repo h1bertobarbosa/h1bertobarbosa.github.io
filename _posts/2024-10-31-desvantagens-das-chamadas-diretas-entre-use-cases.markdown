@@ -5,6 +5,7 @@ title: "Desvantagens das chamadas diretas entre Use Cases"
 date: 2024-10-31 21:58:14 -0300
 categories: [Arquitetura]
 tags: [Clean Architecture, Arquitetura, Desacoplamento]
+description: "Por que chamar um use case dentro de outro gera acoplamento e fragilidade, e como resolver com domínio, filas e command handlers."
 ---
 
 Chamar um _use case_ dentro de outro parece inofensivo, certo? Só que não. Essa prática cria um **sistema frágil, acoplado e difícil de escalar**. Vamos explorar os problemas dessa abordagem e como evitá-los com soluções mais robustas.

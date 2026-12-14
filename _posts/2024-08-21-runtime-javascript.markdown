@@ -5,6 +5,7 @@ title:  "O que é runtime javascript ?"
 date:   2024-08-21 08:59:14 -0300
 categories: [Backend]
 tags: [JavaScript, Node.js]
+description: "Como o JavaScript executa no navegador e no Node.js: engine, Web APIs, fila de callbacks e event loop."
 ---
 
 ## O que é o ambiente de execução(runtime environment) ?

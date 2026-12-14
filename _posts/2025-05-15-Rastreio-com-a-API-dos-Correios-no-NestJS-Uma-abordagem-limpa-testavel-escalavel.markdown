@@ -5,6 +5,7 @@ title: "Integração Correios para Rastreamento de Entregas: Arquitetura Escalá
 date: 2025-05-15 09:00:00 -0300
 categories: [Backend]
 tags: [NestJS, Kafka, Mensageria, Integrações, Resiliência]
+description: "Rastreamento de entregas pelos Correios com NestJS e Kafka: API Gateway, Clean Architecture, testes e lições aprendidas."
 ---
 
 ### Introdução

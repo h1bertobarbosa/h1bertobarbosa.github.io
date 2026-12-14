@@ -5,6 +5,7 @@ title: "Como Testes Mudaram Minha Forma de Trabalhar"
 date: 2025-03-17 21:25:08 -0300
 categories: [Testes e Qualidade]
 tags: [Testes, Carreira]
+description: "De testar no feeling a ter controle: o que mudou na minha rotina quando passei a escrever testes do jeito certo."
 ---
 
 Antes, eu confiava no feeling. Escrevia código, rodava manualmente, dava aquela conferida na tela e, se parecia ok, bora pro deploy. Mas depois que comecei a testar do jeito certo, tudo mudou…

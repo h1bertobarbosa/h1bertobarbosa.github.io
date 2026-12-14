@@ -5,6 +5,7 @@ title: "Implementando um Consumer Kafka com Validação de Payload - Um Estudo d
 date: 2025-05-07 09:24:00 -0300
 categories: [Backend]
 tags: [Kafka, Mensageria, Node.js, Testes]
+description: "Um estudo de caso de consumer Kafka em Node.js com validação de payload, persistência condicional e testes unitários com Jest."
 ---
 
 No universo dos sistemas distribuídos, a comunicação assíncrona via eventos é uma estratégia cada vez mais adotada para garantir escalabilidade e desacoplamento entre serviços. Recentemente, enfrentei o desafio de implementar um consumer Kafka responsável por processar eventos de atualização de entidades de negócio, com a necessidade de validar e persistir dados de integrações específicas. Neste artigo, compartilho a abordagem adotada, os desafios encontrados e exemplos de testes, utilizando nomes e estruturas genéricas para ilustrar o processo.

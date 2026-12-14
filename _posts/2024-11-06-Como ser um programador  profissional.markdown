@@ -5,6 +5,7 @@ title: "Como ser um programador  profissional segundo 'The Clean Coder'"
 date: 2024-11-06 08:46:08 -0300
 categories: [Carreira e Processos]
 tags: [Carreira, Boas Práticas]
+description: "Responsabilidade, ética, aprendizado, estimativas e gestão de tempo: o que define um programador profissional."
 ---
 
 Ser programador e ser profissional são duas coisas bem diferentes. Profissionalismo tem a ver com assumir a responsabilidade pelo que faz, minimizar os danos (tanto no código quanto na funcionalidade) e, claro, manter uma ética de trabalho sólida. Bora falar disso.

@@ -5,6 +5,7 @@ title: "Programação Extrema (XP) segundo The extreme programming"
 date: 2024-11-08 08:40:08 -0300
 categories: [Carreira e Processos]
 tags: [Metodologias Ágeis, Boas Práticas]
+description: "Os valores e práticas da Programação Extrema para entregar com mais velocidade, qualidade e adaptação a mudanças."
 ---
 
 Programação Extrema (XP) — quer velocidade, adaptação e qualidade no desenvolvimento de software? Então para de enrolação e presta atenção. XP não é sobre burocracia. É sobre código limpo, comunicação rápida e feedback constante.

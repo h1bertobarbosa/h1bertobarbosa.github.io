@@ -5,6 +5,7 @@ title: "Node.js no Alpine: vale a pena?"
 date: 2024-11-01 11:35:14 -0300
 categories: [DevOps]
 tags: [Docker, DevOps, Node.js, Performance]
+description: "A imagem Alpine é menor, mas compensa? Os riscos da musl no Node.js e por que preferir a imagem oficial em produção."
 ---
 
 Usar a **imagem Alpine para Node.js** parece tentador por causa do tamanho reduzido. Mas será que realmente vale a pena? Vamos destrinchar os prós e contras e ver por que, no fim das contas, a **imagem oficial do Node.js** ainda é a melhor opção para produção.

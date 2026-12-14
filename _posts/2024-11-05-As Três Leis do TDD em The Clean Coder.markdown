@@ -5,6 +5,7 @@ title: "As Três Leis do TDD em 'The Clean Coder'"
 date: 2024-11-05 07:04:14 -0300
 categories: [Testes e Qualidade]
 tags: [TDD, Testes, Clean Code]
+description: "As três leis do TDD segundo Uncle Bob, o ciclo que elas criam e a confiança que isso traz para refatorar."
 ---
 
 

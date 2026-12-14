@@ -5,6 +5,7 @@ title: "O que acontece quando não tem testes?"
 date: 2025-03-17 21:19:08 -0300
 categories: [Testes e Qualidade]
 tags: [Testes, Boas Práticas]
+description: "Deploy na torcida, retrabalho e medo de mexer no código: o que acontece sem testes e como começar a pensar neles."
 ---
 
 Quem nunca ficou na dúvida se o código vai rodar depois de uma mudança? E ai, como vocês lidam com isso?

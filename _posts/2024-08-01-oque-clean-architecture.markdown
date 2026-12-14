@@ -5,6 +5,7 @@ title:  "O que é Arquitetura de Software?"
 date:   2024-08-01 11:28:14 -0300
 categories: [Arquitetura]
 tags: [Clean Architecture, Arquitetura, Desacoplamento]
+description: "O que é arquitetura de software e como a Clean Architecture organiza entidades, casos de uso, adaptadores e frameworks."
 ---
 
 ## O que é arquitetura de software?

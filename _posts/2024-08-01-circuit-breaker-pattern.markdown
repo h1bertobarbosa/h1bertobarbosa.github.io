@@ -5,13 +5,14 @@ title:  "Padrão - Circuit Breaker"
 date:   2024-08-05 11:28:14 -03
 categories: [Arquitetura]
 tags: [Resiliência, Design Patterns, Node.js]
+description: "Entenda o Circuit Breaker, seus três estados e como ele evita falhas em cascata quando um serviço externo fica lento ou indisponível."
 ---
 
 ## O que é Circuit Breaker?
 
 ### Definição e objetivo
 
-Como tornar o sistema mais resiliente e tolerante a falhas? Resiliência é apenas uma palavra bonita para a capacidade do seu sistema de se recuperar de falhas e continuar operando. Quem popularizou esse padrão foi Miachel Nygard, ele é usado para proteger seu sistema de falhas em serviços externos e evitar cascatas de erros. Ele permite que você construa um serviço tolerante a falhas quando os principais serviços consumidos estiverem indisponíveis ou com alta latência.
+Como tornar o sistema mais resiliente e tolerante a falhas? Resiliência é apenas uma palavra bonita para a capacidade do seu sistema de se recuperar de falhas e continuar operando. Quem popularizou esse padrão foi Michael Nygard, ele é usado para proteger seu sistema de falhas em serviços externos e evitar cascatas de erros. Ele permite que você construa um serviço tolerante a falhas quando os principais serviços consumidos estiverem indisponíveis ou com alta latência.
 
 ### Analogia com disjuntor
 💡

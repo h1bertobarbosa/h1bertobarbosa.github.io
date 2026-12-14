@@ -5,6 +5,7 @@ title: "Otimizando Imagens Docker - Um Guia Completo para Iniciantes"
 date: 2024-11-02 11:35:14 -0300
 categories: [DevOps]
 tags: [Docker, DevOps, Performance]
+description: "Guia para iniciantes: como criar imagens Docker menores, mais seguras e rápidas, com boas práticas e multi-stage build."
 ---
 
 Imagine que você está montando uma mala para viajar. Se colocamos roupas e objetos que não usaremos, a mala fica pesada e difícil de carregar. Docker funciona como uma “mala digital” que armazena tudo o que um software precisa para rodar em qualquer computador. Otimizar imagens Docker é como fazer uma mala leve e eficiente: você só coloca o que realmente precisa, facilitando o transporte e a segurança.
