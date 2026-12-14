@@ -17,8 +17,13 @@ package-lock.json
 
 # IDE configurations
 .idea
-.vscode
+.vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
+!.vscode/tasks.json
 
 # Misc
+# Hidden system files
+*~
+.DS_Store
+Thumbs.db
