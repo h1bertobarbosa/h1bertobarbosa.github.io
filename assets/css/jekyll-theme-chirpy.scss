@@ -15,6 +15,6 @@
 /* append your custom style below */
 
 // Contraste AA (4.5:1) nos números de linha do tema claro
-:root[data-mode='light'] {
+:root[data-bs-theme='light'] {
   --highlight-lineno-color: #6e6e6e;
 }
