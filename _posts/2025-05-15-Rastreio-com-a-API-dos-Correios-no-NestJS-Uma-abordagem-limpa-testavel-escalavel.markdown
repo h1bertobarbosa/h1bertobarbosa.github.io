@@ -6,6 +6,7 @@ date: 2025-05-15 09:00:00 -0300
 categories: [Backend]
 tags: [NestJS, Kafka, Mensageria, Integrações, Resiliência]
 description: "Rastreamento de entregas pelos Correios com NestJS e Kafka: API Gateway, Clean Architecture, testes e lições aprendidas."
+mermaid: true
 ---
 
 ### Introdução
@@ -26,6 +27,27 @@ A solução gira em torno do caso de uso `TrackingOrderStatusService`, responsá
 - Persistir os novos eventos no repositório;
 - Emitir mensagens Kafka sobre mudanças de status;
 - Registrar novos status desconhecidos para posterior mapeamento.
+
+```mermaid
+sequenceDiagram
+    participant S as TrackingOrderStatusService
+    participant R as Repositórios
+    participant G as ProviderTrackingApiGateway
+    participant K as Kafka
+    S->>R: Consulta contas com rastreamento ativo
+    S->>R: Busca os pedidos a atualizar
+    loop Para cada pedido
+        S->>G: getTracking(etiqueta, cep)
+        G-->>S: Eventos dos Correios
+        S->>S: Filtra eventos novos e mapeia status
+        opt Status não mapeado
+            S->>R: Salva o status desconhecido
+            S->>K: Notifica status não encontrado
+        end
+        S->>R: Persiste os novos eventos
+        S->>K: Emite mudança de status
+    end
+```
 
 ### Pontos de Complexidade
 

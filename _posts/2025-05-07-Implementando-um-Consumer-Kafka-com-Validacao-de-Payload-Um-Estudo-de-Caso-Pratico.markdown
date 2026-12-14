@@ -6,6 +6,7 @@ date: 2025-05-07 09:24:00 -0300
 categories: [Backend]
 tags: [Kafka, Mensageria, Node.js, Testes]
 description: "Um estudo de caso de consumer Kafka em Node.js com validação de payload, persistência condicional e testes unitários com Jest."
+mermaid: true
 ---
 
 No universo dos sistemas distribuídos, a comunicação assíncrona via eventos é uma estratégia cada vez mais adotada para garantir escalabilidade e desacoplamento entre serviços. Recentemente, enfrentei o desafio de implementar um consumer Kafka responsável por processar eventos de atualização de entidades de negócio, com a necessidade de validar e persistir dados de integrações específicas. Neste artigo, compartilho a abordagem adotada, os desafios encontrados e exemplos de testes, utilizando nomes e estruturas genéricas para ilustrar o processo.
@@ -46,6 +47,21 @@ O payload relevante para a integração segue a estrutura:
 ```
 
 ### Lógica de Processamento
+
+```mermaid
+flowchart TD
+    A([Evento em entity.update.event]) --> B[Consumer aciona o processamento]
+    B --> C[Busca a configuração da entidade]
+    C --> D[Valida o objeto externalService]
+    D --> E{Configuração existe?}
+    E -- Não --> F[Cria nova configuração]
+    E -- Sim --> G[Atualiza preservando os dados antigos]
+    F --> H{Evento traz subentidade?}
+    G --> H
+    H -- Sim --> I[Adiciona ou atualiza a subentidade]
+    H -- Não --> J([Fim])
+    I --> J
+```
 
 1. **Recebimento do Evento:** O consumer escuta o tópico `entity.update.event` e aciona o método de processamento.
 2. **Busca de Configuração Existente:** O serviço tenta localizar uma configuração existente para a entidade.

@@ -6,6 +6,7 @@ date:   2024-08-05 11:28:14 -03
 categories: [Arquitetura]
 tags: [Resiliência, Design Patterns, Node.js]
 description: "Entenda o Circuit Breaker, seus três estados e como ele evita falhas em cascata quando um serviço externo fica lento ou indisponível."
+mermaid: true
 ---
 
 ## O que é Circuit Breaker?
@@ -30,7 +31,14 @@ Então o padrão Circuit Breaker (Disjuntor) ajuda a evitar falhas em cascata, i
 
 ### Diagrama dos estados
 
-![image](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*iR5aU3Qs5TC5zJWz41HkWg.png)
+```mermaid
+stateDiagram-v2
+    [*] --> Close
+    Close --> Open: falhas atingem o limite
+    Open --> HalfOpen: passa o tempo de espera
+    HalfOpen --> Close: requisição de teste com sucesso
+    HalfOpen --> Open: requisição de teste falha
+```
 
 ## Implementação
 
