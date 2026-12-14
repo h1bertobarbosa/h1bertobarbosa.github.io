@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Promises em Nodejs Paralelo, Sequencial e Corrida – Qual usar?"
 date: 2025-07-18 21:44:00 -0300
-categories: [Desenvolvimento Backend, JavaScript Avançado, Node.js, Programação Assíncrona, Performance de Código]
-tags: [Node.js, JavaScript, Promises, Async Await, Código Assíncrono, Promise.all, Promise.race, Execução Paralela, Execução Sequencial, Concorrência, Programação Assíncrona, Desenvolvimento Web, Backend, Boas Práticas]
+categories: [Backend]
+tags: [JavaScript, Node.js, Performance]
 ---
 
 # Promises em Node.js: Paralelo, Sequencial e Corrida – Como Escolher?

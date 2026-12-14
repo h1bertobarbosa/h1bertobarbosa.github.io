@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Evitando Erros de Índice Único (E11000) ao Usar findOneAndUpdate com upsert no Mongoose"
 date: 2025-04-26 20:11:00 -0300
-categories: [Banco de Dados, Desenvolvimento Backend, Arquitetura de Sistemas, Boas Práticas de Programação, Gestão de Entregas]
-tags: [MongoDB, Mongoose, Upsert, Índices Únicos, Multi-tenant, Modelagem de Dados, E11000, findOneAndUpdate, Boas Práticas, Node.js]
+categories: [Backend]
+tags: [MongoDB, Node.js]
 ---
 
 Como garantir unicidade de remessas em sistemas multi-tenant no MongoDB? Entenda por que erros E11000 acontecem, como alinhar filtros de upsert com índices únicos e evite armadilhas clássicas em modelagem de dados para operações críticas.

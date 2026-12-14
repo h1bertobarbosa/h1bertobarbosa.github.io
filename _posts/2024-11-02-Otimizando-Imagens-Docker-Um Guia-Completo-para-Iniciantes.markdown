@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Otimizando Imagens Docker - Um Guia Completo para Iniciantes"
 date: 2024-11-02 11:35:14 -0300
-categories: [DevOps,Containers,Node.js,Desenvolvimento de Software,Desempenho e Otimização,Imagens Docker,Infraestrutura e Deployment]
-tags: [Alpine Linux, Imagem Docker,Node.js,Desempenho de Aplicações,Ambientes de Produção,Build de Aplicações,Docker,Boas Práticas Docker]
+categories: [DevOps]
+tags: [Docker, DevOps, Performance]
 ---
 
 Imagine que você está montando uma mala para viajar. Se colocamos roupas e objetos que não usaremos, a mala fica pesada e difícil de carregar. Docker funciona como uma “mala digital” que armazena tudo o que um software precisa para rodar em qualquer computador. Otimizar imagens Docker é como fazer uma mala leve e eficiente: você só coloca o que realmente precisa, facilitando o transporte e a segurança.

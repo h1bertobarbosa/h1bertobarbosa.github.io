@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Como ser um programador  profissional segundo 'The Clean Coder'"
 date: 2024-11-06 08:46:08 -0300
-categories: [Carreira em Tecnologia, Desenvolvimento de Software, Ética Profissional, Gestão de Tempo]
-tags: [Robert C. Martin, The Clean Coder,programador profissional, ética de trabalho, responsabilidade no desenvolvimento, aprimoramento contínuo, desenvolvimento de software, gestão de tempo]
+categories: [Carreira e Processos]
+tags: [Carreira, Boas Práticas]
 ---
 
 Ser programador e ser profissional são duas coisas bem diferentes. Profissionalismo tem a ver com assumir a responsabilidade pelo que faz, minimizar os danos (tanto no código quanto na funcionalidade) e, claro, manter uma ética de trabalho sólida. Bora falar disso.

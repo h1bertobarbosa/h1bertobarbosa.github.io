@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Node.js no Alpine: vale a pena?"
 date: 2024-11-01 11:35:14 -0300
-categories: [DevOps,Containers,Node.js,Desenvolvimento de Software,Desempenho e Otimização,Imagens Docker,Infraestrutura e Deployment]
-tags: [Alpine Linux, Imagem Docker,Node.js,Desempenho de Aplicações,Ambientes de Produção,Build de Aplicações,Docker]
+categories: [DevOps]
+tags: [Docker, DevOps, Node.js, Performance]
 ---
 
 Usar a **imagem Alpine para Node.js** parece tentador por causa do tamanho reduzido. Mas será que realmente vale a pena? Vamos destrinchar os prós e contras e ver por que, no fim das contas, a **imagem oficial do Node.js** ainda é a melhor opção para produção.

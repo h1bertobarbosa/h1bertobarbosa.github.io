@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Desvantagens das chamadas diretas entre Use Cases"
 date: 2024-10-31 21:58:14 -0300
-categories: [Arquitetura de Software,Design Patterns,Desenvolvimento de Software,Boas Práticas de Programação,Domain-Driven Design (DDD),Manutenibilidade]
-tags: [Use Cases, Acoplamento,Manutenibilidade de Código,Desacoplamento,Arquitetura Limpa,Reuso de Código,Padrões de Arquitetura]
+categories: [Arquitetura]
+tags: [Clean Architecture, Arquitetura, Desacoplamento]
 ---
 
 Chamar um _use case_ dentro de outro parece inofensivo, certo? Só que não. Essa prática cria um **sistema frágil, acoplado e difícil de escalar**. Vamos explorar os problemas dessa abordagem e como evitá-los com soluções mais robustas.

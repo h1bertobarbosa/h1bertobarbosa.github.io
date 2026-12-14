@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Publicando eventos a partir do domínio - com NestJS"
 date: 2025-03-20 11:20:08 -0300
-categories: [Arquitetura de Software, NestJS, CQRS]
-tags: [Domain Events, Event-Driven, NestJS, Microservices, Clean Architecture]
+categories: [Arquitetura]
+tags: [NestJS, DDD, Arquitetura]
 ---
 
 ## 📌 Eventos de Domínio: O que são e por que usar?

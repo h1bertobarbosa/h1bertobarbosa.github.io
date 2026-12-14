@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "O Que São Containers?"
 date: 2024-11-03 10:53:14 -0300
-categories: [DevOps,Containers,Node.js,Desenvolvimento de Software,Desempenho e Otimização,Imagens Docker,Infraestrutura e Deployment]
-tags: [Alpine Linux, Imagem Docker,Node.js,Desempenho de Aplicações,Ambientes de Produção,Build de Aplicações,Docker,Boas Práticas Docker]
+categories: [DevOps]
+tags: [Docker, DevOps]
 ---
 
 Imagine um container de navio que transporta cargas variadas. Esse container mantém a carga isolada e organizada, pronta para ser transportada a qualquer destino sem preocupações. Em desenvolvimento de software, a ideia é similar: **containers** são pacotes que agrupam o código da aplicação, configurações e dependências, garantindo que ela funcione perfeitamente em qualquer ambiente.

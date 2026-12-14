@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title:  "Evite o Casamento Forçado: Separando Entidades TypeORM de Interfaces"
 date:   2024-08-24 13:25:14 -0300
-categories: ["Desenvolvimento de Software", "Arquitetura de Software", "Boas Práticas"]
-tags: ["TypeORM", "Padrão Repository", "Desacoplamento", "DDD", "Clean Architecture", "Hexagonal Architecture", "Interfaces", "Persistência de Dados", "DAO"]
+categories: [Arquitetura]
+tags: [Arquitetura, Desacoplamento, DDD]
 ---
 
 # Evite o Casamento Forçado: Separando Entidades TypeORM e Interfaces

@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "As Três Leis do TDD em 'The Clean Coder'"
 date: 2024-11-05 07:04:14 -0300
-categories: [Desenvolvimento de Software, Engenharia de Software, Metodologias ágeis, Testes e Qualidade]
-tags: [Test Driven Development, TDD, Robert C. Martin, desenvolvimento de software, testes unitários, The Clean Coder]
+categories: [Testes e Qualidade]
+tags: [TDD, Testes, Clean Code]
 ---
 
 

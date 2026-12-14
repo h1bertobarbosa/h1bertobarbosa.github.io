@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Quando a telemetria virou o bug: um caso real com Mongoose e OpenTelemetry"
 date: 2025-06-14 20:14:00 -0300
-categories: [Engenharia de Software, Microsserviços, Monitoramento e Telemetria, Resolução de Problemas, Boas Práticas em Desenvolvimento, Integrações de Sistemas, Lições Aprendidas, Cultura DevOps, Casos Reais de Debug]
-tags: [NodeJS, Mongoose, OpenTelemetry, MongoDB, Microservices, Observability, Debugging, Software Engineering, DevOps, Backend, Cloud, Instrumentation, API Integration, Developer Experience, Production Issues]
+categories: [Backend]
+tags: [Observabilidade, MongoDB, Node.js]
 ---
 
 ## O erro inesperado

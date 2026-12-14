@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Como os pilares da Programação Orientada a Objetos (POO) se conectam ao SOLID"
 date: 2025-04-07 11:05:08 -0300
-categories: [Fundamentos da POO, Princípios SOLID, Design de Software, Arquitetura e Manutenção]
-tags: [Programação Orientada a Objetos, POO, SOLID, Abstração, Encapsulamento, Herança, Polimorfismo, Princípios SOLID, SRP, OCP, LSP, ISP, DIP, Boas práticas de código, Design de software, Clean Code, Engenharia de Software]
+categories: [Testes e Qualidade]
+tags: [POO, SOLID]
 ---
 
 

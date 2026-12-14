@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Programação Extrema (XP) segundo The extreme programming"
 date: 2024-11-08 08:40:08 -0300
-categories: [desenvolvimento de software, metodologias ágeis, engenharia de software, práticas de TI, gestão de projetos]
-tags: [rogramação extrema, desenvolvimento ágil, metodologia XP, práticas de programação, software colaborativo]
+categories: [Carreira e Processos]
+tags: [Metodologias Ágeis, Boas Práticas]
 ---
 
 Programação Extrema (XP) — quer velocidade, adaptação e qualidade no desenvolvimento de software? Então para de enrolação e presta atenção. XP não é sobre burocracia. É sobre código limpo, comunicação rápida e feedback constante.

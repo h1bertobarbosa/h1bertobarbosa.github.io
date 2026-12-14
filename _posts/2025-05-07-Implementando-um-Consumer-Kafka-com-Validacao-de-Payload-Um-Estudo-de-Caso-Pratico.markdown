@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Implementando um Consumer Kafka com Validação de Payload - Um Estudo de Caso Prático"
 date: 2025-05-07 09:24:00 -0300
-categories: [Arquitetura de Software, Engenharia de Dados, Desenvolvimento Backend, Mensageria e Eventos, Boas Práticas de Programação, Testes de Software, Integrações com Sistemas Externos, Node.js, JavaScript]
-tags: [Kafka, eventos assíncronos, sistemas distribuídos, integração de sistemas, Node.js, consumer Kafka, testes unitários, validação de payload, persistência de dados, arquitetura desacoplada, mensageria, microserviços, Jest, design de software, repositório, subentidades]
+categories: [Backend]
+tags: [Kafka, Mensageria, Node.js, Testes]
 ---
 
 No universo dos sistemas distribuídos, a comunicação assíncrona via eventos é uma estratégia cada vez mais adotada para garantir escalabilidade e desacoplamento entre serviços. Recentemente, enfrentei o desafio de implementar um consumer Kafka responsável por processar eventos de atualização de entidades de negócio, com a necessidade de validar e persistir dados de integrações específicas. Neste artigo, compartilho a abordagem adotada, os desafios encontrados e exemplos de testes, utilizando nomes e estruturas genéricas para ilustrar o processo.

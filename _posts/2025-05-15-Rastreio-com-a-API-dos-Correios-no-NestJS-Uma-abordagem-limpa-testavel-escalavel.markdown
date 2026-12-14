@@ -3,8 +3,8 @@ layout: post
 author: humberto_barbosa
 title: "Integração Correios para Rastreamento de Entregas: Arquitetura Escalável com NestJS e Kafka"
 date: 2025-05-15 09:00:00 -0300
-categories: [Integração com APIs externas, Arquitetura de Software, Engenharia de Software, Desenvolvimento Backend, Boas Práticas de Programação, Testes de Software, Mensageria e Event-Driven Architecture, Observabilidade e Monitoramento, Soluções para E-commerce, Automação de Processos Logísticos, Microsserviços e Escalabilidade, Design Patterns, Clean Code]
-tags: [e-commerce, logística, rastreamento de pedidos, Correios, API Gateway, NestJS, Clean Architecture, Kafka, mensageria, status de entrega, integração de sistemas, testes unitários, jest-mock-extended, resiliência, logging, desacoplamento, injeção de dependência, arquitetura hexagonal, microsserviços, eventos, orquestração, transportadoras, fallback, monitoramento, manutenção de software, boas práticas, automatização, reprocessamento, mock, testes automatizados]
+categories: [Backend]
+tags: [NestJS, Kafka, Mensageria, Integrações, Resiliência]
 ---
 
 ### Introdução
